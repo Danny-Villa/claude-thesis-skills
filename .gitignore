@@ -1,0 +1,53 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor and local environment files
+.idea/
+.vscode/
+*.swp
+*.swo
+.env
+.env.*
+
+# Python and analysis artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# R artifacts
+.Rhistory
+.RData
+.Rproj.user/
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+
+# Sensitive or restricted research data
+data/raw/
+data/restricted/
+data/identifiable/
+**/raw-data/
+**/restricted-data/
+**/identifiable-data/
+**/*participant*
+**/*patient*
+**/*phi*
+
+# Generated analysis outputs
+outputs/
+results/
+figures/generated/
+tables/generated/
+
+# External documents requiring license review before redistribution
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
